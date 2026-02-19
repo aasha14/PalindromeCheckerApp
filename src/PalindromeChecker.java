@@ -16,6 +16,9 @@ public class PalindromeChecker {
  The goal is to establish a clear startup flow.
  @author Developer
  @version 1.6
+ **/
+
+
     public static void main(String[] args){
         System.out.println("Welcome to the palindrome Checker system ");
         System.out.println("version : 1.0");
